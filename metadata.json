@@ -1,0 +1,6 @@
+{
+  "name": "Sakura: Seal of Sorrow",
+  "description": "A pixel-art 2D Metroidvania action RPG where defeated magical monsters drop collectible Cards that grant their skills and abilities in combat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
